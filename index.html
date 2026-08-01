@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Girlfriend's Day ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,300..600&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(145deg, #fce4ec 0%, #f8bbd0 100%);
+            background-attachment: fixed;
+            padding: 20px;
+            margin: 0;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.2) 0%, transparent 60%),
+                        radial-gradient(circle at 80% 70%, rgba(255, 200, 210, 0.15) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Floating petals/decoration */
+        .petal {
+            position: fixed;
+            font-size: 1.5rem;
+            color: #f8a5b8;
+            opacity: 0.3;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatPetal linear infinite;
+        }
+
+        @keyframes floatPetal {
+            0% { transform: translateY(100vh) rotate(0deg) scale(0.5); opacity: 0; }
+            10% { opacity: 0.3; }
+            90% { opacity: 0.3; }
+            100% { transform: translateY(-20vh) rotate(720deg) scale(0.5); opacity: 0; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.78);
+            backdrop-filter: blur(12px) saturate(160%);
+            -webkit-backdrop-filter: blur(12px) saturate(160%);
+            width: 100%;
+            max-width: 720px;
+            padding: 48px 36px 44px;
+            border-radius: 48px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25),
+                        0 2px 10px 0 rgba(255, 255, 255, 0.4) inset;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            text-align: center;
+            min-height: 500px;
+            transition: all 0.4s ease;
+            animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes fadeUp {
+            0% { opacity: 0; transform: translateY(30px) scale(0.96); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        /* ===== IMPROVED FIRST PAGE ===== */
+        .first-page {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 480px;
+            padding: 10px 0;
+        }
+
+        /* Decorative line above */
+        .deco-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            margin-bottom: 16px;
+            width: 100%;
+        }
+
+        .deco-line .line {
+            flex: 1;
+            max-width: 80px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d81b60, transparent);
+        }
+
+        .deco-line .heart-icon {
+            font-size: 1.2rem;
+            color: #d81b60;
+            animation: pulseHeart 1.5s ease-in-out infinite;
+        }
+
+        @keyframes pulseHeart {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+        }
+
+        /* Big greeting with romantic font */
+        .big-greeting {
+            font-family: 'Dancing Script', 'Playfair Display', cursive;
+            font-size: 4.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #d81b60, #ad1457, #d81b60);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 6px;
+            line-height: 1.2;
+            animation: shimmerText 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmerText {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        /* Subtitle with cute tag */
+        .sub-greeting {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: #7f4b5a;
+            margin-bottom: 18px;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        .sub-greeting .heart-emoji {
+            color: #d81b60;
+            display: inline-block;
+            animation: pulseHeart 1.8s ease-in-out infinite;
+        }
+
+        /* Romantic divider */
+        .romantic-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 6px 0 20px;
+            width: 100%;
+        }
+
+        .romantic-divider .line {
+            flex: 1;
+            max-width: 60px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(216, 27, 96, 0.3), transparent);
+        }
+
+        .romantic-divider .diamond {
+            color: rgba(216, 27, 96, 0.3);
+            font-size: 0.8rem;
+        }
+
+        /* Question text with better styling */
+        .question-wrapper {
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 24px;
+            padding: 20px 28px;
+            border: 1px solid rgba(216, 27, 96, 0.06);
+            margin-bottom: 28px;
+            width: 100%;
+            position: relative;
+        }
+
+        .question-wrapper::before {
+            content: '💕';
+            position: absolute;
+            top: -12px;
+            left: 20px;
+            font-size: 1.2rem;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 0 8px;
+            border-radius: 12px;
+        }
+
+        .question-wrapper::after {
+            content: '💕';
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            font-size: 1.2rem;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 0 8px;
+            border-radius: 12px;
+        }
+
+        .question-text-large {
+            font-size: 1.3rem;
+            font-weight: 400;
+            color: #2d1b24;
+            line-height: 1.8;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .question-text-large .highlight {
+            color: #d81b60;
+            font-weight: 600;
+        }
+
+        /* Buttons with hover effects */
+        .btn-group-screenshot {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-top: 4px;
+        }
+
+        .btn-screenshot {
+            padding: 16px 52px;
+            border: none;
+            border-radius: 60px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            font-family: inherit;
+            letter-spacing: 0.5px;
+            min-width: 130px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* YES button with shine effect */
+        .btn-yes {
+            background: linear-gradient(135deg, #d81b60, #ad1457);
+            color: white;
+            box-shadow: 0 8px 24px -6px rgba(173, 20, 87, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-yes::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                45deg,
+                transparent,
+                rgba(255, 255, 255, 0.1),
+                transparent
+            );
+            transform: rotate(45deg) translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+
+        .btn-yes:hover::after {
+            transform: rotate(45deg) translateX(100%);
+        }
+
+        .btn-yes:hover {
+            transform: translateY(-4px) scale(1.04);
+            box-shadow: 0 16px 36px -8px rgba(173, 20, 87, 0.5);
+            background: linear-gradient(135deg, #e91e63, #880e4f);
+        }
+
+        .btn-yes:active {
+            transform: scale(0.95);
+        }
+
+        /* NO button with subtle style */
+        .btn-no {
+            background: rgba(216, 27, 96, 0.06);
+            color: #5d3a44;
+            border: 2px solid rgba(216, 27, 96, 0.12);
+            transition: all 0.3s ease;
+        }
+
+        .btn-no:hover {
+            background: rgba(216, 27, 96, 0.12);
+            transform: translateY(-3px);
+            border-color: #d81b60;
+            box-shadow: 0 8px 24px rgba(173, 20, 87, 0.08);
+        }
+
+        .btn-no:active {
+            transform: scale(0.95);
+        }
+
+        /* Floating hearts decoration */
+        .floating-hearts {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .heart-float {
+            position: fixed;
+            color: #d81b60;
+            font-size: 24px;
+            user-select: none;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0;
+            will-change: transform, opacity;
+            animation: floatHeart linear infinite;
+            filter: drop-shadow(0 4px 12px rgba(216, 27, 96, 0.15));
+            text-shadow: 0 2px 8px rgba(255, 255, 255, 0.3);
+        }
+
+        @keyframes floatHeart {
+            0%   { transform: translateY(100vh) scale(0.4) rotate(0deg); opacity: 0; }
+            12%  { opacity: 0.9; transform: translateY(80vh) scale(1) rotate(4deg); }
+            50%  { opacity: 0.8; transform: translateY(40vh) scale(1.1) rotate(-3deg); }
+            85%  { opacity: 0.6; }
+            100% { transform: translateY(-20vh) scale(0.7) rotate(8deg); opacity: 0; }
+        }
+
+        /* ===== OTHER PAGES (keep minimal for first page focus) ===== */
+        .page {
+            display: none;
+            animation: fadeIn 0.6s ease forwards;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px) scale(0.95); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        @keyframes catSad {
+            0%, 100% { transform: rotate(0deg) scale(1) translateY(0); }
+            50% { transform: rotate(2deg) scale(1.02) translateY(5px); }
+        }
+
+        @keyframes tearDrop {
+            0% { opacity: 0; transform: translateY(-20px) scale(0.5); }
+            50% { opacity: 1; transform: translateY(10px) scale(1); }
+            100% { opacity: 0; transform: translateY(30px) scale(0.8); }
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-8px); }
+            20%, 40%, 60%, 80% { transform: translateX(8px); }
+        }
+
+        @keyframes fadeInDown {
+            0% { opacity: 0; transform: translateY(-10px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.5) rotate(-10deg); opacity: 0; }
+            70% { transform: scale(1.05) rotate(2deg); }
+            100% { transform: scale(1) rotate(0deg); opacity: 1; }
+        }
+
+        @keyframes boxFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+
+        /* Sad Cat Page */
+        .sad-cat-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 350px;
+            padding: 20px 0;
+        }
+
+        .sad-cat {
+            font-size: 8rem;
+            line-height: 1;
+            animation: catSad 2s ease-in-out infinite;
+            display: inline-block;
+            filter: drop-shadow(0 8px 24px rgba(216, 27, 96, 0.15));
+            margin-bottom: 4px;
+            position: relative;
+        }
+
+        .sad-cat .tear {
+            position: absolute;
+            font-size: 2rem;
+            animation: tearDrop 2s ease-in-out infinite;
+        }
+
+        .sad-cat .tear:nth-child(1) {
+            left: 20%;
+            top: 60%;
+            animation-delay: 0.5s;
+        }
+
+        .sad-cat .tear:nth-child(2) {
+            right: 20%;
+            top: 60%;
+            animation-delay: 1s;
+        }
+
+        .sad-text {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #2d1b24;
+            font-family: 'Playfair Display', serif;
+            margin: 8px 0 24px;
+        }
+
+        .sad-text .why {
+            color: #d81b60;
+        }
+
+        .btn-return {
+            padding: 14px 44px;
+            border: none;
+            border-radius: 60px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: inherit;
+            letter-spacing: 0.3px;
+            background: linear-gradient(135deg, #d81b60, #ad1457);
+            color: white;
+            box-shadow: 0 8px 20px -6px rgba(173, 20, 87, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-return:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 14px 28px -8px rgba(173, 20, 87, 0.5);
+            background: linear-gradient(135deg, #e91e63, #880e4f);
+        }
+
+        /* Passcode Page */
+        .passcode-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 350px;
+            padding: 20px 0;
+        }
+
+        .passcode-icon {
+            font-size: 4.5rem;
+            margin-bottom: 8px;
+        }
+
+        .passcode-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d1b24;
+            margin-bottom: 8px;
+        }
+
+        .passcode-hint {
+            font-size: 1rem;
+            color: #7f4b5a;
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+
+        .passcode-input-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .passcode-input {
+            padding: 14px 24px;
+            border-radius: 60px;
+            border: 2px solid rgba(216, 27, 96, 0.20);
+            background: rgba(255, 255, 255, 0.6);
+            font-size: 1.2rem;
+            width: 100%;
+            outline: none;
+            transition: border 0.2s, box-shadow 0.2s;
+            font-family: inherit;
+            text-align: center;
+            letter-spacing: 8px;
+            color: #2d1b24;
+        }
+
+        .passcode-input:focus {
+            border-color: #d81b60;
+            box-shadow: 0 0 0 4px rgba(216, 27, 96, 0.10);
+        }
+
+        .passcode-input.error {
+            border-color: #c62828;
+            animation: shake 0.4s ease;
+        }
+
+        .btn-unlock {
+            padding: 14px 44px;
+            border: none;
+            border-radius: 60px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: inherit;
+            letter-spacing: 0.3px;
+            background: linear-gradient(135deg, #d81b60, #ad1457);
+            color: white;
+            box-shadow: 0 8px 20px -6px rgba(173, 20, 87, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            width: 100%;
+        }
+
+        .btn-unlock:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 14px 28px -8px rgba(173, 20, 87, 0.5);
+            background: linear-gradient(135deg, #e91e63, #880e4f);
+        }
+
+        .btn-unlock:active {
+            transform: scale(0.97);
+        }
+
+        .passcode-error-box {
+            display: none;
+            background: rgba(198, 40, 40, 0.06);
+            border: 2px solid rgba(198, 40, 40, 0.15);
+            border-radius: 16px;
+            padding: 16px 24px;
+            margin-top: 8px;
+            width: 100%;
+            animation: fadeInDown 0.3s ease forwards;
+            text-align: center;
+        }
+
+        .passcode-error-box.show {
+            display: block;
+        }
+
+        .passcode-error-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #c62828;
+            letter-spacing: 0.5px;
+        }
+
+        .passcode-error-sub {
+            font-size: 0.95rem;
+            font-weight: 400;
+            color: #c62828;
+            opacity: 0.8;
+            margin-top: 2px;
+        }
+
+        .passcode-error-icon {
+            font-size: 1.8rem;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .btn-back-passcode {
+            background: transparent;
+            color: #ad1457;
+            border: 2px solid rgba(173, 20, 87, 0.15);
+            padding: 10px 28px;
+            font-size: 0.95rem;
+            min-width: 100px;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: inherit;
+            font-weight: 600;
+            margin-top: 12px;
+        }
+
+        .btn-back-passcode:hover {
+            background: rgba(173, 20, 87, 0.06);
+            transform: translateY(-2px);
+            border-color: #ad1457;
+        }
+
+        /* Boxes Page */
+        .boxes-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d1b24;
+            margin-bottom: 8px;
+        }
+
+        .boxes-subtitle {
+            font-size: 1rem;
+            color: #7f4b5a;
+            margin-bottom: 28px;
+        }
+
+        .boxes-container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .gift-box {
+            flex: 1;
+            min-width: 160px;
+            max-width: 220px;
+            background: linear-gradient(145deg, #f8e1e7, #f3d0d9);
+            border: 3px solid rgba(216, 27, 96, 0.2);
+            border-radius: 24px;
+            padding: 32px 16px 28px;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            position: relative;
+            box-shadow: 0 4px 16px rgba(173, 20, 87, 0.08);
+            animation: boxFloat 3s ease-in-out infinite;
+        }
+
+        .gift-box:nth-child(1) { animation-delay: 0s; }
+        .gift-box:nth-child(2) { animation-delay: 0.6s; }
+
+        .gift-box::before {
+            content: '🎀';
+            position: absolute;
+            top: -12px;
+            font-size: 1.8rem;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+
+        .gift-box:hover {
+            transform: translateY(-12px) scale(1.04);
+            border-color: #d81b60;
+            box-shadow: 0 20px 48px rgba(173, 20, 87, 0.25);
+            background: linear-gradient(145deg, #fad0d9, #f5c0cc);
+            animation-play-state: paused;
+        }
+
+        .gift-box:active {
+            transform: scale(0.95);
+        }
+
+        .gift-box .box-icon {
+            font-size: 3.8rem;
+            line-height: 1;
+            margin-top: 6px;
+        }
+
+        .gift-box .box-label {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #2d1b24;
+            margin-top: 4px;
+        }
+
+        .gift-box .box-desc {
+            font-size: 0.8rem;
+            color: #7f4b5a;
+            text-align: center;
+        }
+
+        .gift-box .question-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(4px);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            font-weight: 700;
+            color: #d81b60;
+            transition: all 0.5s ease;
+            z-index: 2;
+            border: 2px dashed rgba(216, 27, 96, 0.2);
+        }
+
+        .gift-box:hover .question-overlay {
+            opacity: 0.7;
+            transform: scale(0.95);
+        }
+
+        .gift-box.revealed .question-overlay {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .btn-back-boxes {
+            background: transparent;
+            color: #ad1457;
+            border: 2px solid rgba(173, 20, 87, 0.15);
+            padding: 10px 28px;
+            font-size: 0.95rem;
+            min-width: 100px;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: inherit;
+            font-weight: 600;
+            margin-top: 24px;
+        }
+
+        .btn-back-boxes:hover {
+            background: rgba(173, 20, 87, 0.06);
+            transform: translateY(-2px);
+            border-color: #ad1457;
+        }
+
+        /* Reveal Page */
+        .reveal-container {
+            animation: popIn 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        .reveal-image {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 20px;
+            margin: 8px auto 16px;
+            display: block;
+            box-shadow: 0 8px 30px rgba(173, 20, 87, 0.15);
+            border: 3px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .reveal-icon {
+            font-size: 4rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .reveal-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #d81b60;
+            margin-bottom: 8px;
+        }
+
+        .reveal-message {
+            font-size: 1.1rem;
+            color: #2d1b24;
+            line-height: 1.8;
+            max-width: 500px;
+            margin: 0 auto 16px;
+            background: rgba(255, 255, 255, 0.5);
+            padding: 20px 24px;
+            border-radius: 20px;
+            border: 1px solid rgba(216, 27, 96, 0.08);
+            text-align: left;
+        }
+
+        .reveal-message .flowers {
+            font-size: 1.8rem;
+            display: block;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .reveal-message .letter-signature {
+            text-align: right;
+            font-style: italic;
+            color: #ad1457;
+            margin-top: 12px;
+        }
+
+        .btn-back-reveal {
+            background: transparent;
+            color: #ad1457;
+            border: 2px solid rgba(173, 20, 87, 0.15);
+            padding: 10px 28px;
+            font-size: 0.95rem;
+            min-width: 100px;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: inherit;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .btn-back-reveal:hover {
+            background: rgba(173, 20, 87, 0.06);
+            transform: translateY(-2px);
+            border-color: #ad1457;
+        }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 600px) {
+            .container { padding: 32px 18px 32px; border-radius: 32px; min-height: 400px; }
+            .big-greeting { font-size: 3.2rem; }
+            .sub-greeting { font-size: 1.4rem; }
+            .question-text-large { font-size: 1.1rem; }
+            .btn-screenshot { padding: 14px 32px; font-size: 1rem; min-width: 100px; }
+            .btn-group-screenshot { gap: 16px; }
+            .question-wrapper { padding: 16px 18px; }
+            .question-wrapper::before,
+            .question-wrapper::after { font-size: 1rem; top: -10px; }
+            .sad-cat { font-size: 6rem; }
+            .sad-text { font-size: 1.8rem; }
+            .btn-return { padding: 12px 32px; font-size: 1rem; }
+            .passcode-icon { font-size: 3.5rem; }
+            .passcode-title { font-size: 1.6rem; }
+            .passcode-input { font-size: 1rem; padding: 12px 18px; }
+            .boxes-title { font-size: 1.6rem; }
+            .gift-box { min-width: 130px; padding: 24px 12px 20px; }
+            .gift-box .box-icon { font-size: 3rem; }
+            .gift-box::before { font-size: 1.4rem; top: -10px; }
+            .gift-box .question-overlay { font-size: 3rem; }
+            .reveal-image { max-width: 240px; }
+            .reveal-icon { font-size: 3.2rem; }
+            .reveal-title { font-size: 1.6rem; }
+            .boxes-container { gap: 18px; }
+            .sad-cat .tear { font-size: 1.5rem; }
+            .deco-line .line { max-width: 50px; }
+            .romantic-divider .line { max-width: 40px; }
+        }
+
+        @media (max-width: 400px) {
+            .container { padding: 24px 14px 24px; border-radius: 24px; }
+            .big-greeting { font-size: 2.6rem; }
+            .sub-greeting { font-size: 1.2rem; }
+            .question-text-large { font-size: 1rem; }
+            .btn-screenshot { padding: 12px 20px; font-size: 0.9rem; min-width: 80px; }
+            .btn-group-screenshot { gap: 12px; }
+            .question-wrapper { padding: 14px 14px; }
+            .question-wrapper::before,
+            .question-wrapper::after { font-size: 0.8rem; top: -8px; left: 12px; right: 12px; }
+            .sad-cat { font-size: 4.5rem; }
+            .sad-text { font-size: 1.4rem; }
+            .btn-return { padding: 10px 24px; font-size: 0.9rem; }
+            .passcode-icon { font-size: 2.8rem; }
+            .passcode-title { font-size: 1.3rem; }
+            .passcode-input { font-size: 0.9rem; padding: 10px 14px; letter-spacing: 6px; }
+            .btn-unlock { padding: 12px 24px; font-size: 0.9rem; }
+            .passcode-error-box { padding: 12px 16px; }
+            .passcode-error-title { font-size: 0.9rem; }
+            .passcode-error-sub { font-size: 0.8rem; }
+            .passcode-error-icon { font-size: 1.4rem; }
+            .boxes-title { font-size: 1.3rem; }
+            .gift-box { min-width: 100px; padding: 18px 10px 16px; }
+            .gift-box .box-icon { font-size: 2.4rem; }
+            .gift-box .box-label { font-size: 0.85rem; }
+            .gift-box::before { font-size: 1.2rem; top: -8px; }
+            .gift-box .question-overlay { font-size: 2.4rem; }
+            .reveal-image { max-width: 180px; }
+            .reveal-icon { font-size: 2.6rem; }
+            .reveal-title { font-size: 1.3rem; }
+            .reveal-message { font-size: 0.95rem; padding: 14px 16px; }
+            .boxes-container { gap: 12px; }
+            .sad-cat .tear { font-size: 1.2rem; }
+            .deco-line .line { max-width: 30px; }
+            .deco-line .heart-icon { font-size: 1rem; }
+            .romantic-divider .line { max-width: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== FLOATING PETALS ===== -->
+    <div class="petal" style="left: 5%; animation-duration: 18s; animation-delay: 0s;">🌸</div>
+    <div class="petal" style="left: 15%; animation-duration: 22s; animation-delay: 3s;">🌷</div>
+    <div class="petal" style="left: 25%; animation-duration: 16s; animation-delay: 6s;">🌸</div>
+    <div class="petal" style="left: 40%; animation-duration: 20s; animation-delay: 2s;">🌺</div>
+    <div class="petal" style="left: 55%; animation-duration: 24s; animation-delay: 5s;">🌸</div>
+    <div class="petal" style="left: 70%; animation-duration: 18s; animation-delay: 8s;">🌷</div>
+    <div class="petal" style="left: 85%; animation-duration: 21s; animation-delay: 4s;">🌸</div>
+    <div class="petal" style="left: 92%; animation-duration: 19s; animation-delay: 7s;">🌺</div>
+
+    <!-- ===== MAIN CONTAINER ===== -->
+    <div class="container" id="app">
+
+        <!-- ===== PAGE 1: IMPROVED QUESTION ===== -->
+        <div class="page active" id="page-question">
+            <div class="first-page">
+                <!-- Decorative line -->
+                <div class="deco-line">
+                    <span class="line"></span>
+                    <span class="heart-icon">❤️</span>
+                    <span class="line"></span>
+                </div>
+
+                <!-- Big greeting -->
+                <h1 class="big-greeting">HEY BABY!</h1>
+
+                <!-- Sub greeting -->
+                <p class="sub-greeting">
+                    you make my heart skip a beat <span class="heart-emoji">💓</span>
+                </p>
+
+                <!-- Romantic divider -->
+                <div class="romantic-divider">
+                    <span class="line"></span>
+                    <span class="diamond">✦</span>
+                    <span class="line"></span>
+                </div>
+
+                <!-- Question with wrapper -->
+                <div class="question-wrapper">
+                    <p class="question-text-large">
+                        I HAVE A LITTLE <span class="highlight">SURPRISE</span> FOR YOU.<br />
+                        WOULD YOU LIKE TO SEE IT?
+                    </p>
+                </div>
+
+                <!-- Buttons -->
+                <div class="btn-group-screenshot">
+                    <button class="btn-screenshot btn-yes" id="btnYes">YES </button>
+                    <button class="btn-screenshot btn-no" id="btnNo">NO </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== PAGE 2: SAD CAT ===== -->
+        <div class="page" id="page-confused">
+            <div class="sad-cat-container">
+                <div style="display: flex; align-items: center; justify-content: center; position: relative;">
+                    <span class="sad-cat">
+                        😿
+                        <span class="tear">💧</span>
+                        <span class="tear">💧</span>
+                    </span>
+                </div>
+                <div class="sad-text">
+                    <span class="why">why</span>?
+                </div>
+                <button class="btn-return" id="btnReturn">Return</button>
+            </div>
+        </div>
+
+        <!-- ===== PAGE 3: PASSCODE ===== -->
+        <div class="page" id="page-passcode">
+            <div class="passcode-container">
+                <div class="passcode-icon">🔐</div>
+                <div class="passcode-title">Enter Passcode</div>
+                <div class="passcode-hint">💡 Hint: Your birthday and my birthday</div>
+                <div class="passcode-input-group">
+                    <input type="password" class="passcode-input" id="passcodeInput" placeholder="• • • •" maxlength="4" inputmode="numeric" />
+                    <button class="btn-unlock" id="btnUnlock">Unlock 💖</button>
+                    <div class="passcode-error-box" id="passcodeErrorBox">
+                        <span class="passcode-error-icon">❌</span>
+                        <div class="passcode-error-title">Wrong Passcode</div>
+                        <div class="passcode-error-sub">Try again</div>
+                    </div>
+                    <button class="btn-back-passcode" id="btnBackFromPasscode">← Back</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== PAGE 4: TWO BOXES ===== -->
+        <div class="page" id="page-boxes">
+            <div class="boxes-title">🎁 Choose Your Gift 🎁</div>
+            <div class="boxes-subtitle">Pick a box to reveal your surprise!</div>
+            <div class="boxes-container">
+                <!-- Box 1: Bouquet of Red Roses -->
+                <div class="gift-box" data-gift="flowers">
+                    <div class="question-overlay"><span>❓</span></div>
+                    <span class="box-icon">🎁</span>
+                    <span class="box-label">Gift Box</span>
+                    <span class="box-desc">Click to open</span>
+                </div>
+                <!-- Box 2: Love Letter -->
+                <div class="gift-box" data-gift="letter">
+                    <div class="question-overlay"><span>❓</span></div>
+                    <span class="box-icon">🎁</span>
+                    <span class="box-label">Gift Box</span>
+                    <span class="box-desc">Click to open</span>
+                </div>
+            </div>
+            <button class="btn-back-boxes" id="btnBackFromBoxes">← Back</button>
+        </div>
+
+        <!-- ===== PAGE 5: GIFT REVEAL ===== -->
+        <div class="page" id="page-reveal">
+            <div class="reveal-container" id="revealContent">
+                <!-- Content will be dynamically inserted -->
+            </div>
+            <button class="btn-back-reveal" id="btnBackFromReveal">← Back to Boxes</button>
+        </div>
+
+    </div>
+
+    <script>
+        (function() {
+            "use strict";
+
+            // ===== PAGE NAVIGATION =====
+            const pages = {
+                question: 'page-question',
+                confused: 'page-confused',
+                passcode: 'page-passcode',
+                boxes: 'page-boxes',
+                reveal: 'page-reveal'
+            };
+
+            const PASSCODE = '1715';
+
+            const pageElements = {};
+            Object.values(pages).forEach(id => {
+                pageElements[id] = document.getElementById(id);
+            });
+
+            function goToPage(pageId) {
+                Object.values(pages).forEach(id => {
+                    pageElements[id].classList.remove('active');
+                });
+                pageElements[pageId].classList.add('active');
+                document.querySelector('.container').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+
+            function goToQuestion() { goToPage(pages.question); }
+            function goToConfused() { goToPage(pages.confused); }
+            function goToPasscode() {
+                goToPage(pages.passcode);
+                document.getElementById('passcodeInput').value = '';
+                document.getElementById('passcodeErrorBox').classList.remove('show');
+                document.getElementById('passcodeInput').className = 'passcode-input';
+                document.getElementById('passcodeInput').focus();
+            }
+            function goToBoxes() { goToPage(pages.boxes); }
+            function goToReveal() { goToPage(pages.reveal); }
+
+            // ===== BUTTON EVENTS =====
+            document.getElementById('btnYes').addEventListener('click', goToPasscode);
+            document.getElementById('btnNo').addEventListener('click', goToConfused);
+            document.getElementById('btnReturn').addEventListener('click', goToQuestion);
+            document.getElementById('btnBackFromPasscode').addEventListener('click', goToQuestion);
+            document.getElementById('btnBackFromBoxes').addEventListener('click', goToQuestion);
+            document.getElementById('btnBackFromReveal').addEventListener('click', goToBoxes);
+
+            // ===== PASSCODE =====
+            const passcodeInput = document.getElementById('passcodeInput');
+            const passcodeErrorBox = document.getElementById('passcodeErrorBox');
+            const btnUnlock = document.getElementById('btnUnlock');
+
+            function checkPasscode() {
+                const input = passcodeInput.value.trim();
+                if (input === PASSCODE) {
+                    passcodeErrorBox.classList.remove('show');
+                    passcodeInput.className = 'passcode-input';
+                    setTimeout(() => {
+                        goToBoxes();
+                    }, 300);
+                } else {
+                    passcodeErrorBox.classList.add('show');
+                    passcodeInput.className = 'passcode-input error';
+                    passcodeInput.value = '';
+                    setTimeout(() => {
+                        passcodeInput.className = 'passcode-input';
+                    }, 500);
+                    passcodeInput.focus();
+                }
+            }
+
+            btnUnlock.addEventListener('click', checkPasscode);
+            passcodeInput.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    checkPasscode();
+                }
+            });
+
+            passcodeInput.addEventListener('focus', () => {
+                passcodeInput.className = 'passcode-input';
+            });
+
+            // ===== GIFT DATA =====
+            const giftData = {
+                flowers: {
+                    icon: '🌹',
+                    title: 'Bouquet of Red Roses!',
+                    image: 'flowers.jpg',
+                    message: `
+                        <span class="flowers">🌹🌹🌹</span>
+                        To My Beautiful Baby,<br /><br />
+                        These flowers are only a small reminder of how much you mean to me. The red roses speak of the passion and love I have for you, while the white roses reflect the pure and genuine place you hold in my heart. You are the first person I think of when I wake up and the last person on my mind before I sleep. Loving you is the easiest and best thing I've ever done.Thank you for being my happiness, my comfort, and my forever favorite person..<br />
+                        
+                        <strong>You are my flower, my love, my everything. ❤️</strong>
+                    `
+                },
+                letter: {
+                    icon: '💌',
+                    title: 'A Love Letter For You',
+                    image: 'couple.jpg',
+                    message: `
+                        Madam Baby,<br /><br />
+                        Gusto lang kita i-assure na kahit wala pang tayo there is nothing to worry about, Im commited to you and only you lang po, and wala akong balak mag pursue pa ng iba, if there is anything that you need from me to help  ease any feelings of jealousy, please don't hesitate na sabihin sakin kase I am here for you and i want to build our relationship based on trust and open communication, and alam ko na marami pa tayong pagdadaanan dahil nagsisimula pa lang tayo ng kwento natin. Alam ko at expected ko na darating tayo sa mga mabibigat na punto, kaya sana handa tayo na harapin lahat yun, kasi kung ako ang tatanungin hanggat ikaw ang kasamaa ko palagi akong handa manatili sayo. And last baby mamahallin kita sa paraang hindi mo na kailangaan itanong kung bakit ikaw ang pinili ko, mamahalin kita kasi ikaw yan :)<br /><br />
+                        <span class="letter-signature">Yours forever, Your One and Only ❤️</span>
+                    `
+                }
+            };
+
+            // Click on any gift box
+            document.querySelectorAll('.gift-box').forEach(box => {
+                box.addEventListener('click', function() {
+                    const giftType = this.dataset.gift;
+                    const gift = giftData[giftType];
+                    
+                    if (gift) {
+                        this.classList.add('revealed');
+                        
+                        const revealContent = document.getElementById('revealContent');
+                        revealContent.innerHTML = `
+                            <span class="reveal-icon">${gift.icon}</span>
+                            <div class="reveal-title">${gift.title}</div>
+                            <img src="${gift.image}" alt="${gift.title}" class="reveal-image" />
+                            <div class="reveal-message">${gift.message}</div>
+                        `;
+                        goToReveal();
+                        
+                        for (let i = 0; i < 25; i++) {
+                            setTimeout(createCelebrationHeart, i * 100);
+                        }
+                    }
+                });
+            });
+
+            // ===== CELEBRATION HEARTS =====
+            function createCelebrationHeart() {
+                const heart = document.createElement('div');
+                heart.className = 'heart-float';
+                const variants = ['❤️', '💕', '💖', '🌸', '🌺', '✨', '💗', '🩷', '🎀', '💝', '🌟', '🌹'];
+                heart.textContent = variants[Math.floor(Math.random() * variants.length)];
+                const size = 20 + Math.random() * 30;
+                heart.style.fontSize = size + 'px';
+                heart.style.left = (5 + Math.random() * 90) + '%';
+                const duration = 5 + Math.random() * 5;
+                heart.style.animationDuration = duration + 's';
+                heart.style.animationDelay = (Math.random() * 2) + 's';
+                document.body.appendChild(heart);
+                setTimeout(() => {
+                    if (heart.parentNode) heart.remove();
+                }, (duration + 3) * 1000);
+            }
+
+            // ===== AMBIENT HEARTS =====
+            function createAmbientHeart() {
+                const heart = document.createElement('div');
+                heart.className = 'heart-float';
+                const variants = ['❤️', '💕', '💖', '🌸', '✨', '💗', '🩷'];
+                heart.textContent = variants[Math.floor(Math.random() * variants.length)];
+                const size = 16 + Math.random() * 22;
+                heart.style.fontSize = size + 'px';
+                heart.style.left = (5 + Math.random() * 90) + '%';
+                const duration = 10 + Math.random() * 8;
+                heart.style.animationDuration = duration + 's';
+                heart.style.animationDelay = (Math.random() * 8) + 's';
+                document.body.appendChild(heart);
+                setTimeout(() => {
+                    if (heart.parentNode) heart.remove();
+                }, (duration + 4) * 1000);
+            }
+
+            let heartInterval = setInterval(createAmbientHeart, 400);
+
+            document.addEventListener('visibilitychange', function() {
+                if (document.hidden) {
+                    clearInterval(heartInterval);
+                } else {
+                    if (!heartInterval) {
+                        heartInterval = setInterval(createAmbientHeart, 400);
+                    }
+                }
+            });
+
+            for (let i = 0; i < 6; i++) {
+                setTimeout(createAmbientHeart, i * 150);
+            }
+
+            console.log('💖 Happy Girlfriend\'s Day — Choose your gift box! 🎁');
+        })();
+    </script>
+
+</body>
+</html>
